@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Special Surprise For You </title>
+    
+    <!-- Google Fonts for aesthetic romantic typography & font combos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- User Configuration -->
+    <script src="./config.js"></script>
+    <script defer src="./assets/index-7HaHvbnf.js"></script>
+    <link rel="stylesheet" href="./assets/index-DF3xqeiN.css">
+      <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100%;
+        background-color: #fff5f8 !important;
+        color: #1f2937;
+        overflow-x: hidden;
+        overflow-y: auto;
+      }
+      #root {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100dvh;
+      }
+      .fixed-stars-bg {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+        background-color: #fff5f8;
+        background-image: url('./assets/stars-bg-horizontal.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+      }
+      @media (max-width: 768px), (orientation: portrait) {
+        .fixed-stars-bg {
+          background-image: url('./assets/stars-bg-vertical.png');
+        }
+      }
+
+      /* Prevent WebView vh-collapse & vertical clipping across ALL screens */
+      .h-screen,
+      .min-h-screen {
+        height: auto !important;
+        min-height: 100dvh !important;
+      }
+      .max-h-screen,
+      .max-h-\[50vh\],
+      .max-h-\[72vh\],
+      .max-h-\[760px\],
+      .sm\:max-h-\[75vh\] {
+        max-height: none !important;
+      }
+      .h-\[92vh\] {
+        height: auto !important;
+        min-height: 620px !important;
+      }
+      .h-\[calc\(100vh-100px\)\] {
+        height: auto !important;
+        min-height: 560px !important;
+      }
+
+      /* Outer surprise screen wrappers (Bouquet, Music, Letter) */
+      .h-screen.overflow-hidden {
+        overflow-x: hidden !important;
+        overflow-y: visible !important;
+        padding-top: 3.75rem !important;
+        padding-bottom: 6.5rem !important;
+        justify-content: flex-start !important;
+      }
+
+      /* Bouquet card */
+      .h-screen > .flex-1 {
+        flex: 1 0 auto !important;
+        min-height: 540px !important;
+        overflow: visible !important;
+      }
+
+      /* Music mobile container */
+      .max-w-\[400px\].h-\[92vh\] {
+        height: auto !important;
+        min-height: 620px !important;
+        max-height: none !important;
+        padding-top: 0.75rem !important;
+        padding-bottom: 2.5rem !important;
+        gap: 0.75rem !important;
+        overflow: visible !important;
+      }
+
+      /* Letter mobile wrapper (closed envelope & opened letter) */
+      .flex.lg\:hidden.flex-col.items-center.justify-between.w-full.h-full {
+        height: auto !important;
+        min-height: 600px !important;
+        justify-content: center !important;
+        align-items: center !important;
+        padding-top: 1rem !important;
+        padding-bottom: 4.5rem !important;
+        overflow: visible !important;
+      }
+
+      /* Opened letter card: keep exact 497x677 proportion without vh collapse */
+      .aspect-\[497\/677\] {
+        max-height: none !important;
+        height: auto !important;
+        width: min(92vw, 380px) !important;
+        min-height: 490px !important;
+        aspect-ratio: 497 / 677 !important;
+        margin-top: 0.5rem !important;
+        margin-bottom: 4rem !important;
+      }
+      .aspect-\[497\/677\] > img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+      }
+
+      /* Closed envelope wrapper: keep centered and never pushed off-screen */
+      .max-w-\[310px\] {
+        width: min(86vw, 320px) !important;
+        min-height: 260px !important;
+      }
+      .-translate-y-6,
+      .-translate-y-8 {
+        --tw-translate-y: 0px !important;
+      }
+      @media (max-width: 1023px) {
+        .aspect-\[497\/677\] {
+          --tw-translate-y: 0px !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="text-gray-800 antialiased overflow-x-hidden selection:bg-pink-200 selection:text-pink-900">
+    <div class="fixed-stars-bg" aria-hidden="true"></div>
+    <div id="root"></div>
+  </body>
+</html>
